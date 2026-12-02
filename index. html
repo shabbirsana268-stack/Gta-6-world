@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="GTA 6 World - Latest Grand Theft Auto VI news, characters, map information and gaming guides.">
+<title>GTA 6 World | Latest News & Updates</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101014;
+  color: white;
+  line-height: 1.6;
+}
+
+header {
+  background: #17171e;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 2px solid #ed4caa;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #ff55bd;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 9px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #ff55bd;
+}
+
+.hero {
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  padding: 65px 8%;
+  background: linear-gradient(90deg, #15111c, #361b43);
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #ff55bd;
+}
+
+.hero p {
+  color: #ddd;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ed42a9;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+section {
+  padding: 65px 8%;
+}
+
+.section-title {
+  font-size: 30px;
+  margin-bottom: 30px;
+  color: #ff55bd;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #1c1c25;
+  border: 1px solid #343440;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 24px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #ff55bd;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #ff78c9;
+}
+
+.card p {
+  color: #ccc;
+}
+
+.about {
+  background: #191921;
+}
+
+footer {
+  background: #08080b;
+  text-align: center;
+  padding: 28px;
+  color: #aaa;
+}
+
+footer a {
+  color: #ff55bd;
+}
+
+@media(max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .hero {
+    min-height: 400px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">GTA 6 WORLD</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#news">News</a>
+    <a href="#characters">Characters</a>
+    <a href="#map">Map</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>WELCOME TO <span>GTA 6 WORLD</span></h1>
+    <p>Your destination for Grand Theft Auto VI news, updates, characters, map information and gaming guides.</p>
+    <a href="#news" class="btn">Explore Latest Updates</a>
+  </div>
+</section>
+
+<section id="news">
+  <h2 class="section-title">Latest GTA 6 News</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>GTA 6 Release Updates</h3>
+      <p>Explore official announcements and the latest confirmed information about GTA 6.</p>
+    </article>
+    <article class="card">
+      <h3>GTA 6 Gameplay</h3>
+      <p>Discover officially revealed gameplay features and what makes the game exciting.</p>
+    </article>
+    <article class="card">
+      <h3>GTA 6 World</h3>
+      <p>Explore the world of Leonida and the famous Vice City.</p>
+    </article>
+  </div>
+</section>
+
+<section id="characters" class="about">
+  <h2 class="section-title">Main Characters</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>Jason Duval</h3>
+      <p>Learn about Jason and his role in the GTA 6 story.</p>
+    </article>
+    <article class="card">
+      <h3>Lucia Caminos</h3>
+      <p>Discover Lucia, one of the main characters of GTA 6.</p>
+    </article>
+  </div>
+</section>
+
+<section id="map">
+  <h2 class="section-title">GTA 6 Map & Locations</h2>
+  <div class="card">
+    <h3>Welcome to Leonida</h3>
+    <p>Explore information about Vice City, locations, landscapes and the world of GTA 6.</p>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2 class="section-title">About GTA 6 World</h2>
+  <p>GTA 6 World is an independent fan information website created to share gaming news, guides and information about Grand Theft Auto VI. We are not affiliated with Rockstar Games.</p>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 GTA 6 World. All rights reserved.</p>
+  <p>Independent fan website. Not affiliated with Rockstar Games.</p>
+</footer>
+
+</body>
+</html>
